@@ -4,7 +4,6 @@ Mintonette-Cup est une application web développée avec Vue.js 3 et Node.js. Le
 
 Le frontend utilise Vue.js pour l'interface utilisateur, tandis que le backend s'appuie sur Express.js pour gérer les requêtes et les échanges avec la base de données PostgreSQL.
 
-**État du projet :** En cours de développement.
 
 ---
 
